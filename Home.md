@@ -11,3 +11,5 @@ Vamos a partir del bloque serie de la colección Jedi. Para nosotros será una m
 ### Sábado, 27-Oct-2019
 
 Ya tengo el bloque putc-bit, para enviar el estado de un bit. Voy a hacer la versión transparente (TC: Transparent channel) que permite encadenarlos. He hecho pruebas con caracteres normales y la cosa funciona bastante bien :-)
+
+El componente putc-bit-TC también está listo. Con este componente ya se puede hacer una "tabla de verdad" cutre, que aparezca bien muestreando a una frecuencia fija, o bien cuando hay un cambio en las entradas
