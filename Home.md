@@ -17,4 +17,12 @@ El componente putc-bit-TC también está listo. on este componente ya se puede h
 ### Sábado, 02-Nov-2019
 
 El putc-bit (-TC) está funcionando muy bien. Ahora hay que permitir que se pueda enviar un carácter cualquiera
+Putc-char: ejemplo 2 hecho: Imprimir el estado del pulsador y un /n al final... OK!
 
+Para probarlo con el tio hay que ejecutar esta línea:
+
+```
+tio -m INLCRNL /dev/ttyUSB1
+```
+
+TODO: Ejemplo 3: puerta not. Se muestrean la entrada y la salida cada 100ms
