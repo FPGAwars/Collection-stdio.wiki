@@ -25,4 +25,17 @@ Para probarlo con el tio hay que ejecutar esta línea:
 tio -m INLCRNL /dev/ttyUSB1
 ```
 
+El ejemplo 2 funciona muy bien directamente desde el terminal. Para configurarlo hay que poner:
+
+```
+stty -F /dev/ttyUSB1 raw ispeed 115200 ospeed 115200 cs8 -ignpar -cstopb -echo
+```
+Y luego con sólo hacer:
+
+```
+cat /dev/ttyUSB1
+```
+
+ya vemos lo que nos envía la placa :-)   ¡¡Mola!!!
+
 TODO: Ejemplo 3: puerta not. Se muestrean la entrada y la salida cada 100ms
