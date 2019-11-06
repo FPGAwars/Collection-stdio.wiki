@@ -44,4 +44,7 @@ Ejemplo 3: puerta not. Se muestrean la entrada y la salida cada 100ms
 
 Ejemplo 4 del Putc-char listo: tabla de verdad de la puerta not. Se envía el estado de la entrada y la salida cada vez que hay un cambio en el estado de la entrada
 
-TODO: Putc-char-TC
+Putc-char-TC: Ejemplo 1 y 2 listos!
+
+TODO: Ejemplo 3: research/test-01
+Ejemplo 4: Tabla verdad NOT: A0S1
