@@ -38,4 +38,10 @@ cat /dev/ttyUSB1
 
 ya vemos lo que nos envía la placa :-)   ¡¡Mola!!!
 
-TODO: Ejemplo 3: puerta not. Se muestrean la entrada y la salida cada 100ms
+Ejemplo 3: puerta not. Se muestrean la entrada y la salida cada 100ms
+
+### Miércoles, 06-Nov-2019
+
+Ejemplo 4 del Putc-char listo: tabla de verdad de la puerta not. Se envía el estado de la entrada y la salida cada vez que hay un cambio en el estado de la entrada
+
+TODO: Putc-char-TC
