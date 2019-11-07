@@ -52,4 +52,10 @@ Ya tengo los ejemplos 3 y 4 de Putc-char-TC. Funcionan muy bien! :-)  He hecho e
 
 Lo siguiente será meter el componente para las cadenas, que es super importante: PRINT!
 
+¡Ya tengo una primera versión del bloque de Print!  Voy a hacer algunons ejemplos
 
+Para pasar de texto a ASCII se puede usar esta línea en python:
+
+```
+print(" ".join(["{:02X}".format(ord(i)) for i in "Mi cadena de texto"]))
+```
