@@ -46,5 +46,10 @@ Ejemplo 4 del Putc-char listo: tabla de verdad de la puerta not. Se envía el es
 
 Putc-char-TC: Ejemplo 1 y 2 listos!
 
-TODO: Ejemplo 3: research/test-01
-Ejemplo 4: Tabla verdad NOT: A0S1
+### Jueves, 07-Nov-2019
+
+Ya tengo los ejemplos 3 y 4 de Putc-char-TC. Funcionan muy bien! :-)  He hecho el ejemplo de monitorizar una puerta NOT, y va de lujo
+
+Lo siguiente será meter el componente para las cadenas, que es super importante: PRINT!
+
+
