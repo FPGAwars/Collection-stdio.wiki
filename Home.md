@@ -57,5 +57,5 @@ Lo siguiente será meter el componente para las cadenas, que es super importante
 Para pasar de texto a ASCII se puede usar esta línea en python:
 
 ```
-print(" ".join(["{:02X}".format(ord(i)) for i in "Mi cadena de texto"]))
+print(" ".join(["{:02X}".format(ord(i)) for i in "Mi cadena de texto"]) + " 00")
 ```
