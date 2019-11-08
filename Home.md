@@ -59,3 +59,14 @@ Para pasar de texto a ASCII se puede usar esta línea en python:
 ```
 print(" ".join(["{:02X}".format(ord(i)) for i in "Mi cadena de texto"]) + " 00")
 ```
+
+## Viernes, 08-Nov-2019
+
+Ejemplos a hacer:
+
+* Ejemplo 1: Imprimir dos cadenas, una al apretar el pulsador 1 y otra al apretar el 2
+* Ejemplo 2: Lo mismo pero con ASCII ART
+* Ejemplo 3: Pantalla con mensaje inicial, al hacer reset: "HW STDIO...". Con el pulsador SW1 se cambia el estado de un LED (toggle) y se imprime la cadena OK!. Con el pulsador SW2 se imprime el estado actual del LED: ON u OFF
+
+Para hacer pruebas con el terminal hw de entrada, se puede probar el ejemplo 3 pero usando la tecla r para "Leer" el estado del LED. Luego ampliarlo con otras teclas para cambiar las entradas
+
