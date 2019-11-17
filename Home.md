@@ -72,6 +72,10 @@ Para hacer pruebas con el terminal hw de entrada, se puede probar el ejemplo 3 p
 
 Para los mensajes en ARTE ASCII estoy usando este enlace: http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20
 
+## Domingo, 17-Nov-2019
+
+Ya tengo listo el bloque Getc-bit para recibir bits. Funciona muy bien!
+
 
 
 
