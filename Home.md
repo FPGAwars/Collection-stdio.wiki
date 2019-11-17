@@ -77,5 +77,5 @@ Para los mensajes en ARTE ASCII estoy usando este enlace: http://patorjk.com/sof
 Ya tengo listo el bloque Getc-bit para recibir bits. Funciona muy bien!
 
 TODO: Ejemplo 2 del getc-bit: Encender y apagar dos leds con 0,1 y 's' y 'n'
-
+TODO: InputLn-bit: para introducir un bit, con edición
 
