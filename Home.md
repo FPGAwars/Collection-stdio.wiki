@@ -87,4 +87,7 @@ Ejemplo 3 del getc-bit Listo!: Preguntar inicialmente por el encendido de un cir
 
 TODO: Input-bit: para introducir un bit, con o sin eco. Es necesario porque hay que gestionar la habilitación o no de los receptores. Así, el receptor se convierte también en una máquina
 
+## Miércones, 20-Nov-2019
+
+
 
