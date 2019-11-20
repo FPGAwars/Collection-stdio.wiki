@@ -89,5 +89,5 @@ TODO: Input-bit: para introducir un bit, con o sin eco. Es necesario porque hay 
 
 ## Miércones, 20-Nov-2019
 
-
+Ya tengo los tres ejemplos del input-bit listos. También he hecho el bloque printLN-OK y su depurador correspondiente. Es el momento de hacer la Release 0.1
 
