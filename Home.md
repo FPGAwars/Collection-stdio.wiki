@@ -89,8 +89,9 @@ TODO: Input-bit: para introducir un bit, con o sin eco. Es necesario porque hay 
 
 ## Miércoles, 20-Nov-2019
 
-Ya tengo los tres ejemplos del input-bit listos. También he hecho el bloque printLN-OK y su depurador correspondiente. Es el momento de hacer la Release 0.1
+Ya tengo los tres ejemplos del input-bit listos. También he hecho el bloque printLN-OK y su depurador correspondiente. Es el momento de hacer la Release 0.1. OK!
 
 ## Miércoles, 27-Nov-2019
 
-TODO
+Ya tengo una versión de print para el bus stdout (print-asc). Se le pasa como parámetros caracteres ASCII (Colocando su código ascii en la memoria). Voy a modificar todos los ejemplos para usar este nueva rutina de print
+
