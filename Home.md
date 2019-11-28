@@ -140,3 +140,19 @@ A reference to a wire or reg ('j') is not allowed in a constant expression.
 Part select expressions must be constant
 ```
 
+El código mínimo que provoca el error es este:
+
+```
+reg [7:0] mem_8 [0:4];
+reg [8:1] str = "hola";
+
+integer j;
+initial begin
+  
+  for (j = 0; j < 4; j++)
+    mem_8[j] = str[j+1: j];
+
+end
+```
+
+
