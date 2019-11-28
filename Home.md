@@ -121,3 +121,22 @@ Lo he reducido a lo mínimo, este código da error:
 localparam STR = "hola";
 localparam LEN = $size(STR);
 ```
+
+OK. Ese error se soluciona usando $bits en vez de size
+
+```
+localparam LEN = $bits(STR);
+```
+Lo he probado y va bien... pero aparece otro error en el iverilog:
+
+```verilog
+ mem_8[LENT-1 - j] = str[ 8*(j+E)+1 : 8*(j+E+1) ];
+```
+
+El mensaje de error es:
+
+```
+A reference to a wire or reg ('j') is not allowed in a constant expression.
+Part select expressions must be constant
+```
+
