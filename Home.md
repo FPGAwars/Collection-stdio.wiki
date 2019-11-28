@@ -154,5 +154,11 @@ initial begin
 
 end
 ```
+Parece que al verilog lo que no le gusta es usar el operador :, pero si se usa la variable j parece que se lo traga... Una posible solución sería obtener los 8 bits del caracter a pelo, usando concatenación de bits. Este es un ejemplo con 2 bits, que no da error:
 
+```
+mem_8[j] = {str[j], str[j-1]};
+```
+
+¿Funcionará para 8?
 
