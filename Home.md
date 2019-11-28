@@ -114,3 +114,10 @@ Sale este error:
 ```
 Unable to evaluate parameter LEN value : ($size(<STR="\00\000", wid=16))/(32'b0000000000000000000000000001000)
 ```
+
+Lo he reducido a lo mínimo, este código da error:
+
+```
+localparam STR = "hola";
+localparam LEN = $size(STR);
+```
