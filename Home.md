@@ -96,3 +96,10 @@ Ya tengo los tres ejemplos del input-bit listos. También he hecho el bloque pri
 Ya tengo una versión de print para el bus stdout (print-asc). Se le pasa como parámetros caracteres ASCII (Colocando su código ascii en la memoria). Voy a modificar todos los ejemplos para usar este nueva rutina de print
 
 ¡Listo! El print-TC ya está eliminado y se ha sustituido por print-asc
+
+## Jueves, 28-Nov-2019
+
+¡Ya tengo el primer bloque print-str funcionando! Es para cadenas de 4 caracteres, y puesto que hay un 0 al final, solo podemos imprimir mensajes de 3 caracteres. Por ejemplo "OK\n" :-)
+
+Antes de seguir voy a explorar más el bug que aparece en las memorias inicializadas desde cadena de texto al hacer la verificación:
+
