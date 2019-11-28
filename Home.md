@@ -103,3 +103,14 @@ Ya tengo una versión de print para el bus stdout (print-asc). Se le pasa como p
 
 Antes de seguir voy a explorar más el bug que aparece en las memorias inicializadas desde cadena de texto al hacer la verificación:
 
+En la línea:
+
+```verilog
+localparam LEN = $size(STR)/8;
+```
+
+Sale este error:
+
+```
+Unable to evaluate parameter LEN value : ($size(<STR="\00\000", wid=16))/(32'b0000000000000000000000000001000)
+```
