@@ -169,5 +169,5 @@ Perfecto! Ya tengo los bloques print-str-2 y print-str-4 operativos, con sus eje
 
 Ya tengo listas todas las memorias que faltan: 64B, 128B y 256B, tanto de inicialización con código ASCII como con cadenas
 
-* NEXT: Implementar print-asc-64B y sus circuitos implicados (máquina de contar con stop)
+* NEXT: Implementar print-asc-128B y sus circuitos implicados (máquina de contar con stop)
 
