@@ -164,3 +164,10 @@ mem_8[j] = {str[j], str[j-1]};
 
 ¡¡¡Siiiiii!!!! Joder... parece que funciona!!!! Ya no da el error en verificación y parece que sintetiza bien!!
 Perfecto! Ya tengo los bloques print-str-2 y print-str-4 operativos, con sus ejemplos de prueba :-)
+
+## Martes, 03-Dic-2019
+
+Ya tengo listas todas las memorias que faltan: 64B, 128B y 256B, tanto de inicialización con código ASCII como con cadenas
+
+* NEXT: Implementar print-asc-64B y sus circuitos implicados (máquina de contar con stop)
+
