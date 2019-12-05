@@ -171,3 +171,8 @@ Ya tengo listas todas las memorias que faltan: 64B, 128B y 256B, tanto de inicia
 
 * NEXT: Implementar print-asc-128B y sus circuitos implicados (máquina de contar con stop)
 
+## Jueves, 05-Dic-2019
+
+Listo print-asc-128 y print-str-128
+
+* NEXT: print-asc-256 y print-str-256
