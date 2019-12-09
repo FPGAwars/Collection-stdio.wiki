@@ -176,3 +176,14 @@ Ya tengo listas todas las memorias que faltan: 64B, 128B y 256B, tanto de inicia
 Listo print-asc-128 y print-str-128
 
 * NEXT: print-asc-256 y print-str-256
+
+## Lunes, 9-dic-2019
+
+Ya tengo todos los ejemplos migrados a los buses stdin y stdout.
+Primer ejemplo de hcalc-0.1, un calculadora de bit, que usa un acumulador (acc = acc + op). El usuario introduce el operando binario (0,1) y se va acumulando. El resultado se muestra sólo en un bit
+
+Next: Calculadora de 1 bit de 2 operandos. Hay dos versiones, la version de terminal y la version que vaya rellenando op1 + op2 = res....
+
+Next: Pruebas de la memoria de 2x1 bits  
+Next: Pruebas de la pila...
+
