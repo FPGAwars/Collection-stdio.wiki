@@ -184,6 +184,6 @@ Primer ejemplo de hcalc-0.1, un calculadora de bit, que usa un acumulador (acc =
 
 Next: Calculadora de 1 bit de 2 operandos. Hay dos versiones, la version de terminal y la version que vaya rellenando op1 + op2 = res.... OK!
 
-Next: Pruebas de la memoria de 2x1 bits  
+Next: Pruebas de la memoria de 2x1 bits...OK!  
 Next: Pruebas de la pila...
 
