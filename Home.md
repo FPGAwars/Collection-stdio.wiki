@@ -187,3 +187,10 @@ Next: Calculadora de 1 bit de 2 operandos. Hay dos versiones, la version de term
 Next: Pruebas de la memoria de 2x1 bits...OK!  
 Next: Pruebas de la pila...
 
+## Martes, 24-dic-2019
+
+Recordatorio:
+
+```
+tio -m INLCRNL,ODELBS,OCRNL /dev/ttyUSB1
+```
